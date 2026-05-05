@@ -2,7 +2,7 @@
 
 We appreciate taking your time to explore [Damn Vulnerable Bank](https://github.com/rewanthtammana/Damn-Vulnerable-Bank).
 
-You can contribute and help us to make things better.
+You can contribute and help us to make things better...
 
 * [Contribute to the Android application](https://github.com/rewanthtammana/Damn-Vulnerable-Bank)
 * [Contribute to the API application](https://github.com/rewanthtammana/Damn-Vulnerable-Bank)
